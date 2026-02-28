@@ -1,0 +1,24 @@
+node_modules/
+dist/
+coverage/
+
+# Certificates (generated, may contain keys)
+certs/*.pem
+certs/*.key
+
+# Logs and temp
+*.log
+*.tmp
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,25 @@
+{
+  "routes": [
+    {
+      "pattern": "^app\\.local$",
+      "target": "http://127.0.0.1:3000"
+    },
+    {
+      "pattern": "^api\\.local$",
+      "target": "http://127.0.0.1:3002"
+    }
+  ],
+  "defaultTarget": "http://127.0.0.1:3004",
+  "domains": [
+    "app.local",
+    "api.local"
+  ],
+  "certificates": {
+    "dir": "./certs",
+    "domains": [
+      "*.local",
+      "localhost"
+    ],
+    "autoGenerate": true
+  }
+}
